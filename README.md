@@ -14,6 +14,19 @@ npm run dev
 
 Откройте http://localhost:3000 — регистрация, затем дашборд.
 
+Подробнее про запуск на ПК: [docs/DESKTOP_RUN.md](docs/DESKTOP_RUN.md).
+
+## Мобильные платформы (отдельные инструкции)
+
+- [Android — mobile/android/README.md](mobile/android/README.md)
+- [iOS — mobile/ios/README.md](mobile/ios/README.md)
+
+Нативных проектов в репозитории пока нет; файлы описывают PWA, TWA и Capacitor поверх уже задеплоенного сайта.
+
+## Что сделано в первой итерации
+
+См. [docs/FIRST_PROMPT_RESULT_RU.md](docs/FIRST_PROMPT_RESULT_RU.md).
+
 ## Монетизация
 
 - Бесплатный тариф: до 5 подписок (`FREE_SUBSCRIPTION_LIMIT` в `src/lib/constants.ts`).
